@@ -1,5 +1,0 @@
-image::https://i.imgur.com/waxjVZ4.png[header]
-
-[hr]
-
-elcome to the log-sistemas wiki!
