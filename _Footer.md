@@ -1,1 +1,0 @@
-Los Santos Police Dept.
