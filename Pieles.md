@@ -1,5 +1,9 @@
 En esta área visualizarás gran mayoría de pieles que podrá ayudar a la interpretación de cada usuario, se muestra gran catálogo de modelos que el jugador podrá usar, como es obvio las pieles departamentales sólo podrás utilizarlas si formas parte de la facción.
 
+
+***
+
+
 ## Corrections officer
 ![1](https://i.imgur.com/CpGzssB.png)
 
