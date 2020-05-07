@@ -1,7 +1,7 @@
 # Modelos oficiales
 En esta área visualizarás gran mayoría de pieles que podrá ayudar a la interpretación de cada usuario, se muestra gran catálogo de modelos que el jugador podrá usar, como es obvio las pieles departamentales sólo podrás utilizarlas si formas parte de la facción.
 
-- Catálogo
+- [Catálogo](https://github.com/rockfordroleplay/dev-blog/wiki/Pieles#modelos-oficiales)
   - [Corrections officer](https://github.com/rockfordroleplay/dev-blog/wiki/Pieles#corrections-officer)
   - [Biker](https://github.com/rockfordroleplay/dev-blog/wiki/Pieles#biker)
   - [Civilian](https://github.com/rockfordroleplay/dev-blog/wiki/Pieles#civilian)
