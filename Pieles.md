@@ -41,8 +41,3 @@ En esta área visualizarás gran mayoría de pieles que podrá ayudar a la inter
 
 ## Crew
 ![9](https://i.imgur.com/fcG5eAP.png)
-
-| asd | Segundo encabezado |
-| ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
