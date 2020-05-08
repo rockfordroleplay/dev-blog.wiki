@@ -60,7 +60,7 @@ La vida útil del motor disminuye en 0.001 cada 1 minuto mientras el vehículo e
 
 Se puede comprar un motor o engranajes en la mecánica del servidor. Las bicicletas y los vehículos que no tienen un motor físico usan engranajes.
 
-### Bateria
+### Batería
 La batería es la parte vital para el uso de un vehículo, ya que requiere una batería cargada para tener un vehículo con sus características activas. Una batería llena comienza con el 100% (100,000) de vida, una batería mediana tiene 50% (50,000) de vida y una batería que requiere un 10% de mantenimiento (10,000). Cuando la batería alcanza el 5% (5,000) de vida, las luces / v no funcionarán. Si la batería alcanza el 0%, el motor no arrancará.
 
 La vida útil de la batería disminuye en 0.001 cada vez que arranca el vehículo y cada 1 minuto mientras el vehículo tiene los faros encendidos.
