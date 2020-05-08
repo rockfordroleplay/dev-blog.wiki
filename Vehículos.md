@@ -130,7 +130,7 @@ Los valores del seguro son proporcionales a los precios del concesionario.
 | ------------- | ------------- | ------------- |
 | I | 10% | Restaura el HP del vehículo al máximo después de ser generado y cobra por recuperar el vehículo destruido al 4% del precio del vehículo.  |
 | II | 25% | Restaura el HP del vehículo al máximo después de ser generado, restaura la carrocería del vehículo completamente cuando se genera y carga para recuperar el vehículo destruido al 2% del precio del vehículo.  |
-| III | 40% | Restablece el HP del vehículo al máximo después de ser generado, restaura la carrocería del vehículo completamente cuando se genera y la exención de pagar una tarifa para recuperar el vehículo destruido |
+| III | 40% | Restablece el HP del vehículo al máximo después de ser generado, restaura la carrocería del vehículo completamente cuando se genera y la exención de pagar una tarifa para recuperar el vehículo destruido. |
 
 ### Tasa de recuperación del vehículo
 Su vehículo tiene un límite de diez veces cuando está completamente destruido. Cuando se alcanza el límite de tiempos destruidos, solo se puede generar y usar con una tarifa de recuperación pagada, esta tarifa varía según el seguro contratado. Si no tiene seguro, el valor será el 7% del valor del vehículo en el concesionario.
