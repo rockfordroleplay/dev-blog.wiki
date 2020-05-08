@@ -1,9 +1,9 @@
 # Comunicación
-- Comunicación
-  - Canales de radio
-  - Comunicación presencial
-  - Medios de comunicación no presencial
-  - Comunicación en el personaje a través del foro
+- [Comunicación](https://github.com/rockfordroleplay/dev-blog/wiki/Comunicaci%C3%B3n#comunicaci%C3%B3n-1)
+  - [Canales de radio](https://github.com/rockfordroleplay/dev-blog/wiki/Comunicaci%C3%B3n#canales-de-radio)
+  - [Comunicación presencial](https://github.com/rockfordroleplay/dev-blog/wiki/Comunicaci%C3%B3n#comunicación-presencial)
+  - [Medios de comunicación no presencial](https://github.com/rockfordroleplay/dev-blog/wiki/Comunicaci%C3%B3n#medios-de-comunicación-no-presencial)
+  - [Comunicación en el personaje a través del foro](https://github.com/rockfordroleplay/dev-blog/wiki/Comunicaci%C3%B3n#comunicación-en-el-personaje-a-través-del-foro)
 
 ## Comunicación
 Las formas de expresarse fonéticamente dentro del servidor son infinitas. Es extremadamente necesario que la creatividad del jugador sea predominante en situaciones que involucren diálogos entre personajes. Todos los jugadores deben usar bien la **radio, el micrófono, el megáfono, los gritos, los susurros, los recursos del teléfono celular**, o cualquier otro recurso que implique fonética.
