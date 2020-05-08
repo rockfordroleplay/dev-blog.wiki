@@ -1,1 +1,1 @@
-![header](https://i.imgur.com/UyYt35B.png)
+<p align="center"><img src="https://i.imgur.com/CteFIYY.png"></p>
