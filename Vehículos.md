@@ -1,42 +1,42 @@
 # Vehículos
-- Concesionario
-- Atributos
-  - Motor
-  - Batería
-  - Millas
-  - Tipo de combustible
-  - Deducción de la batería y daños en el motor
-- Personalización
-  - Cerradura
-  - Alarma
-  - Seguro
-  - Tasa de recuperación del vehículo
-  - Inmovilizador
-  - Pase de peaje
-  - Placa personalizado
-- Comandos
-  - /v lista
-  - /v listatexto
-  - /v estacionar
-  - /v comprarvacante
-  - /v actualizar
-  - /v spawn
-  - /v bloqueo
-  - /v stats
-  - /v copiarllave
-  - /v resetearllaves
-  - /v eliminar
-  - /v vendercoche
-  - /v comprar
-  - /v maletero
-- Límites
-- Otros
-  - Maletero
-  - Armas visibles
-  - Venta de vehículos al concesionario
-  - Estacionamientos
-  - Daño vehicular por armas de fuego
-  - Destrucción del vehículo y tasa de recuperación
+- [Concesionaria](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#consecionaria)
+- [Atributos](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#atributos)
+  - [Motor](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#motor)
+  - [Batería](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#batería)
+  - [Millas](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#millas)
+  - [Combustible](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#combustible)
+  - [Deducción de la batería y daños en el motor](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#deducción-de-la-batería-y-daños-en-el-motor)
+- [Personalización](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#personalización)
+  - [Cerradura](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#cerradura)
+  - [Alarma](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#alarma)
+  - [Seguro](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#seguro)
+  - [Tasa de recuperación del vehículo](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#tasa-de-recuperación-del-vehículo)
+  - [Inmovilizador](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#inmovilizador)
+  - [Pase de peaje](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#pase-de-peaje)
+  - [Placa personalizada](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#placa-personalizada)
+- [Comandos](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#comandos)
+  - [/v lista](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-lista)
+  - [/v listatexto](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-listatexto)
+  - [/v estacionar](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-estacionar)
+  - [/v comprarvacante](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-comprarvacante)
+  - [/v actualizar](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-actualizar)
+  - [/v spawn](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-spawn)
+  - [/v bloqueo](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-bloqueo)
+  - [/v stats](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-stats)
+  - [/v copiarllave](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-copiarllave)
+  - [/v resetearllaves](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-resetearllaves)
+  - [/v eliminar](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-eliminar)
+  - [/v vendercoche](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-vendercoche)
+  - [/v comprar](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-comprar)
+  - [/v maletero](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#v-maletero)
+- [Límites](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#límites)
+- [Otros](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#otros)
+  - [Maletero](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#maletero)
+  - [Armas visibles](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#armas-visibles)
+  - [Venta de vehículos al concesionario](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#venta-de-vehículos-al-consecionario)
+  - [Estacionamientos](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#estacionamientos)
+  - [Daño vehicular por armas de fuego](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#daño-vehicular-por-armas-de-fuego)
+  - [Destrucción del vehículo y tasa de recuperación](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#destrucción-del-vehículo-y-tasa-de-recuperación)
 
 ***
 ## Consecionaria
@@ -264,7 +264,7 @@ Pensando en un sistema alternativo, que no escape de la realidad y que proporcio
 
 El sistema tiene en cuenta las millas, el estado de la batería del vehículo, el estado del motor del vehículo y sus opciones (alarma, bloqueo, inmovilizador y seguro). El concesionario paga el 50% del monto cobrado por él en uno nuevo. El estado del motor y la batería se calcula en función del porcentaje de uso. Un vehículo después de salir del concesionario perderá el 30% de su valor.
 
-El sistema se puede usar como método de consulta para averiguar cuánto vale su vehículo en el mercado y, por lo tanto, estipular un precio de venta para otros jugadores en función del precio que el NPC ha propuesto pagar. Los vehículos aéreos y navales podrán usar el comando / v salesconce en la ubicación del parque / v debido a que no pueden ir al concesionario.
+El sistema se puede usar como método de consulta para averiguar cuánto vale su vehículo en el mercado y, por lo tanto, estipular un precio de venta para otros jugadores en función del precio que el NPC ha propuesto pagar. Los vehículos aéreos y navales podrán usar el comando /v vendercoche en la ubicación del /v estacionar debido a que no pueden ir al concesionario.
 
 **Los vehículos que parecen $0 es la razón por la cual el concesionario no lo compra.**
 
