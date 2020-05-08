@@ -35,7 +35,7 @@
   - [Armas visibles](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#armas-visibles)
   - [Venta de vehículos al concesionario](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#venta-de-vehículos-al-consecionario)
   - [Estacionamientos](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#estacionamientos)
-  - [Daño vehicular por armas de fuego](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#daño-vehicular-por-armas-de-fuego)
+  - [Daño vehícular por armas de fuego](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#daño-vehícular-por-armas-de-fuego)
   - [Destrucción del vehículo y tasa de recuperación](https://github.com/rockfordroleplay/dev-blog/wiki/Veh%C3%ADculos#destrucción-del-vehículo-y-tasa-de-recuperación)
 
 ***
