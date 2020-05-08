@@ -276,7 +276,7 @@ Si posee una casa, su vehículo puede estacionarse dentro de un radio de 25 metr
 Este sistema adicional se desarrolló para reducir el desorden al generar su vehículo, por lo que no molesta a los jugadores en su vida diaria con sus vehículos en algún juego de roles y de la nada surge un vehículo de un engendro.
 
 ### Daño vehicular por armas de fuego
-choque a las perforaciones por disparos. Anteriormente, el servidor solo confiaba en identificar partes del vehículo con tal daño, ahora también mostrará pinchazos causados por disparos.
+La identificación de daños a los vehículos a través del comando, ya sea daño físico, como una abolladura en el parachoques hasta que se pinche con disparos. Anteriormente, el servidor solo confiaba en identificar partes del vehículo con tal daño, ahora también mostrará pinchazos causados por disparos.
 
 Cada arma del Grand Theft Auto tiene su calibre, para reducir la necesidad de exponer el nombre del arma utilizada, decidimos colocar el calibre de la munición que perforaba en el cuerpo del vehículo. De esta manera, cuando use el comando **/daños** verá un retorno similar al actual **/lesiones** (usado en jugadores lesionados), especificará todos los daños en ese vehículo.
 
