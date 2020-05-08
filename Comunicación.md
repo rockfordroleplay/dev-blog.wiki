@@ -1,4 +1,4 @@
-### Comunicación
+# Comunicación
 - Comunicación
   - Canales de radio
   - Comunicación presencial
